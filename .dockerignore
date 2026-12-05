@@ -1,0 +1,13 @@
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.hypothesis
+.env
+*.db
+*.db-wal
+*.db-shm
+artifacts
+reports
+building-plan.md
